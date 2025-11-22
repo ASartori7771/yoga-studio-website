@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block content %}
+
+<section class="hero">
+    <div class="hero-overlay"></div>
+
+    <div class="hero-text">
+        <h1>Harmonia</h1>
+        <h2>Find Balance & Harmony</h2>
+        <p>Welcome to our Yoga Center — a peaceful space to reconnect with your mind, body, and breath. 
+        Join our classes and start your journey today.</p>
+        <a class="hero-btn" href="{% url 'programs' %}">View Programs</a>
+    </div>
+</section>
+
+{% endblock %}

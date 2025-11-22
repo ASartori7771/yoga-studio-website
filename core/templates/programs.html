@@ -1,0 +1,71 @@
+{% extends "base.html" %}
+{% load static %}
+{% block content %}
+
+<div class="programs-bg">
+
+<section class="programs-intro">
+    <h1>Our Yoga Programs</h1>
+    <p>
+        Whether you're a complete beginner or an experienced yogi, we offer a variety 
+        of programs designed to help you grow, strengthen, and reconnect with yourself.
+    </p>
+</section>
+
+<section class="programs-grid">
+
+    <!-- Program 1 -->
+    <div class="program-card">
+        <img src="{% static 'images/program1.jpg' %}" alt="Vinyasa Flow">
+        <h2>Vinyasa Flow</h2>
+        <p>
+            A dynamic class linking breath with movement. Ideal for improving flexibility 
+            and building strength through fluid sequences.
+        </p>
+    </div>
+
+    <!-- Program 2 -->
+    <div class="program-card">
+        <img src="{% static 'images/program2.jpg' %}" alt="Hatha Yoga">
+        <h2>Hatha Yoga</h2>
+        <p>
+            A balanced practice focused on alignment, breathwork, and mindful postures. 
+            Perfect for beginners and those seeking a slower-paced session.
+        </p>
+    </div>
+
+    <!-- Program 3 -->
+    <div class="program-card">
+        <img src="{% static 'images/program3.jpg' %}" alt="Restorative Yoga">
+        <h2>Restorative Yoga</h2>
+        <p>
+            A deeply relaxing, gentle practice that uses props to support the body. 
+            Perfect for stress relief and quieting the mind.
+        </p>
+    </div>
+
+    <!-- Program 4 -->
+    <div class="program-card">
+        <img src="{% static 'images/program4.jpeg' %}" alt="Power Yoga">
+        <h2>Power Yoga</h2>
+        <p>
+            A strong, energetic class focused on building endurance, muscle tone, and 
+            mental focus through challenging sequences.
+        </p>
+    </div>
+
+    <!-- Program 5 -->
+    <div class="program-card">
+        <img src="{% static 'images/program5.jpg' %}" alt="Meditation & Breathwork">
+        <h2>Meditation & Breathwork</h2>
+        <p>
+            Guided meditation and pranayama designed to calm the mind, balance emotions, 
+            and cultivate mindfulness.
+        </p>
+    </div>
+
+</section>
+
+</div>
+
+{% endblock %}

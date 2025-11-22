@@ -1,0 +1,65 @@
+{% extends "base.html" %}
+{% load static %}
+{% block content %}
+
+<div class="about-bg">
+
+<section class="about-intro">
+    <h1>About Our Yoga Center</h1>
+    <p>
+        Harmonia was founded with one purpose: to create a peaceful, welcoming space 
+        where individuals of all ages can reconnect with their body, mind, and spirit. 
+        What began as a small community project has grown into a nurturing environment 
+        offering a wide variety of yoga programs, mindfulness workshops, and holistic practices.
+    </p>
+    <p>
+        We believe that yoga is more than movement — it is a path toward balance, clarity, 
+        and inner harmony. Our mission is to guide each student on their personal journey 
+        with compassion, dedication, and expertise.
+    </p>
+</section>
+
+<section class="teachers">
+
+    <!-- Teacher 1 -->
+    <div class="teacher-profile left">
+        <img src="{% static 'images/teacher1.jpg' %}" alt="Teacher 1">
+        <div class="teacher-text">
+            <h2>Michelle Torres</h2>
+            <p>
+                Michelle specializes in Vinyasa and Hatha flow. Her teaching style focuses on mindful movement, strength, 
+                conscious breathing, and creating a comfortable space for beginners and advanced students alike.
+            </p>
+        </div>
+    </div>
+
+    <!-- Teacher 2  -->
+    <div class="teacher-profile left">
+        <div class="teacher-text">
+            <h2>Sara Reed</h2>
+            <p>
+                Sara Reed has been practicing yoga for over 12 years and specializes in restorative yoga and mindfulness practices. 
+                Her gentle approach focuses on deep relaxation, healing movement, and 
+                reconnecting with the breath. She is passionate about creating a peaceful 
+                environment where students can unwind, release stress, and cultivate inner balance.
+            </p>
+        </div>
+        <img src="{% static 'images/teacher2.jpg' %}" alt="Teacher 2">
+    </div>
+
+    <!-- Teacher 3 -->
+    <div class="teacher-profile right">
+        <div class="teacher-text">
+            <h2>Jonathan Silva</h2>
+            <p>
+                Jonathan blends traditional yoga techniques with modern alignment principles. 
+                With a background in anatomy and meditation, his classes provide grounding and a deeper understanding of one’s own body.
+            </p>
+        </div>
+        <img src="{% static 'images/teacher3.jpg' %}" alt="Teacher 3">
+    </div>
+
+</section>
+
+</div>
+{% endblock %}
